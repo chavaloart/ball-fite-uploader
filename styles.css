@@ -10,7 +10,8 @@ html { color: var(--ink); background: var(--paper); font-family: Arial, Helvetic
 body { margin: 0; }
 a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 4px; }
 .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 18px clamp(20px, 5vw, 72px); border-bottom: 2px solid var(--ink); }
-.brand { font-size: 1.15rem; font-weight: 900; letter-spacing: .08em; text-decoration: none; }
+.brand { display: inline-flex; align-items: center; gap: .7rem; font-size: 1.15rem; font-weight: 900; letter-spacing: .08em; text-decoration: none; }
+.brand img { width: 42px; height: 42px; object-fit: contain; image-rendering: pixelated; }
 nav { display: flex; flex-wrap: wrap; gap: 22px; font-weight: 700; }
 nav a[aria-current="page"] { color: var(--red); }
 main { width: min(1180px, calc(100% - 40px)); margin: 0 auto; }
